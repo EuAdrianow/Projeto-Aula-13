@@ -1,4 +1,5 @@
 import { Categoria } from "./categoria.model";
+import { Usuario } from "./usuario.model";
 
 export interface Lancamento {
   id: number;
